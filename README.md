@@ -47,4 +47,4 @@ This script uses R with packages: `xlsx`, `XML`, `RCurl`, `rvest`, `stringr`, `l
 
 ## Notes
 
-This was a group course project. The R feature-engineering pipeline and the Python modeling script are both included here to show my contribution to the data and modeling process — the original notebook file wasn't saved, so `modeling.py` was transcribed directly from the code shown in the team's presentation.
+This was a group course project. The R feature-engineering pipeline and the Python modeling script are both included here to show my contribution to the data and modeling process. The original notebook file was lost, so `modeling.py` was transcribed directly from the code shown in the presentation.
