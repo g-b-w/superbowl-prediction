@@ -6,9 +6,9 @@ Can a team's historical performance, Elo ratings, and betting market data predic
 
 ## Overview
 
-This project builds a prediction pipeline for NFL games using ~30+ years of historical scores, betting lines (spreads and over/unders), and team-level Elo ratings, with the goal of modeling Super Bowl winner probability. The team combined traditional performance stats with market-based signals (point spreads, over/under lines) and engineered features like Elo rating differential, divisional matchup flags, and rolling scoring averages.
+This project builds a prediction pipeline for NFL games using ~30+ years of historical scores, betting lines (spreads and over/unders), and team-level Elo ratings, with the goal of modeling Super Bowl winner probability. The team combined traditional performance stats with market based signals (point spreads, over/under lines) and engineered features like Elo rating differential, divisional matchup flags, and rolling scoring averages.
 
-**My contribution:** I worked across multiple stages of this project — data preprocessing, feature engineering (including the Elo rating and spread/over-under logic in the R script below), and contributing to the modeling and analysis discussion as a team.
+**My contribution:** I worked across multiple stages of this project, including data preprocessing, feature engineering (including the Elo rating and spread/over-under logic in the R script below), and contributing to the modeling and analysis discussion as a team.
 
 ## Data
 
